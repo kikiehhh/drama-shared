@@ -92,3 +92,9 @@ Slot 18:00 dihapus. Satu episode baru per serial per hari; episode diproduksi du
 - Naskah Nicol baru: tulis `home/episodes/knNN.json` di nicolas-projek (format: `home/episodes/README.md`). Eps. 1 Diamond
   lama (dihapus pemilik) & draf nd02 lama tidak dihitung dan tidak disentuh.
 - Kids Family sudah dihapus pemilik (t870u): tidak ada di repo mana pun yang baru.
+
+## Registri suara (`cast/voices.json`)
+Satu sumber suara untuk semua seri: `voice` + `voice_style` per tokoh, model TTS `gemini-2.5-flash-preview-tts`.
+`tools/sync_shared.sh` di bayu-projek (dan nicolas-projek lewat mesin yang sama) menimpakan isinya ke roster sebelum
+produksi. Ubah suara tokoh di sini saja. `niko` = duplikat Nicol, jangan dipakai. Iqbal = Achird (belum pernah tayang
+dengan Puck; mengikuti PR #40).
