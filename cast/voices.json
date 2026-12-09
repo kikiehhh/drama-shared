@@ -1,5 +1,5 @@
 {
- "_help": "Satu registri suara untuk SEMUA seri (bayu-projek, nicolas-projek, crossover). tools/sync_shared.sh di tiap repo menimpa voice/voice_style di drama_auto/roster.json dengan isi file ini sebelum produksi, jadi Udin/Nicol/dll bersuara sama di Bayu Vlog dan Kisah Nicol. Ubah suara di SINI saja.",
+ "_help": "Satu registri suara untuk SEMUA seri (bayu-projek, nicolas-projek, crossover). tools/sync_shared.sh di tiap repo menimpa voice/voice_style di drama_auto/roster.json dengan isi file ini sebelum produksi, jadi Udin/Nicol/dll bersuara sama di Bayu Vlog dan Kisah Nicol. Ubah suara di SINI saja. Model TTS untuk semua suara drama: gemini-2.5-flash-preview-tts (satu model, jangan dicampur). 'niko' jangan pernah dipakai (duplikat Nicol).",
  "voices": {
   "bayu": {
    "name": "Bayu",
@@ -168,8 +168,9 @@
   },
   "iqbal": {
    "name": "Iqbal",
-   "voice": "Puck",
-   "voice_style": "Jawa medok santai"
+   "voice": "Achird",
+   "voice_style": "Kamu cowok Indonesia delapan belas tahun, anak gamer kompleks perumahan yang ceria, ramah dan pintar; suara remaja cowok yang ringan dan jernih, tempo cepat dan bersemangat seperti sedang main game, gampang kaget dan suara melonjak tinggi kalau takut, logat Jakarta santai. Bicara natural seperti orang Indonesia asli, hidup, tidak datar, tidak seperti robot.",
+   "_decided": "2026-12-09: Iqbal never spoke in a published episode (Bayu ep01-ep15 + Shorts, old voice bank), so PR #40's Achird is kept and the registry follows it (was Puck, shared with Ujang)."
   },
   "niko": {
    "name": "Nicol",
@@ -186,5 +187,9 @@
    "voice": "Sadaltager",
    "voice_style": "Cowok umur empat puluhan, suara ramah dan heboh, cepat, logat Jawa-Jakarta, suka tertawa."
   }
- }
+ },
+ "tts_model": "gemini-2.5-flash-preview-tts",
+ "never_cast": [
+  "niko"
+ ]
 }
