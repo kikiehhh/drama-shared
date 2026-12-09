@@ -1,0 +1,46 @@
+name: Kumpulkan cast & bank suara bersama
+
+# Tiap 30 menit: ambil tokoh baru + baris suara baru dari bayu-projek dan nicolas-projek (repo publik,
+# tanpa token tambahan) lalu simpan di sini. bayu-projek & nicolas-projek menyalin cast/ dari sini
+# sebelum produksi (tools/sync_shared.sh). Tidak pernah menghapus suara.
+on:
+  schedule:
+    - cron: "7,37 * * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: harvest
+  cancel-in-progress: false
+
+jobs:
+  harvest:
+    name: "Kumpulkan tokoh & suara"
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - name: Ambil bayu-projek & nicolas-projek (sparse)
+        run: |
+          for r in bayu-projek nicolas-projek; do
+            git clone -q --depth 1 --filter=blob:none --sparse "https://github.com/kikiehhh/$r" "src/$r" || continue
+            git -C "src/$r" sparse-checkout set drama_auto drama_assets/v3/audio drama_assets/v3/voice_bank_manifest.json || true
+          done
+      - name: Gabungkan
+        run: |
+          ARGS=""
+          [ -d src/bayu-projek ] && ARGS="$ARGS bayu=src/bayu-projek"
+          [ -d src/nicolas-projek ] && ARGS="$ARGS nicol=src/nicolas-projek"
+          python3 tools/harvest.py $ARGS
+          rm -rf src
+      - name: Simpan
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add cast voice_bank
+          git diff --cached --quiet && { echo "tidak ada perubahan"; exit 0; }
+          git commit -q -m "harvest: cast & bank suara $(date -u +%F)"
+          for i in 1 2 3; do git pull -q --rebase origin main && git push -q origin HEAD:main && exit 0; sleep 5; done
+          exit 1
