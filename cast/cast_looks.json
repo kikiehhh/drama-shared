@@ -291,9 +291,61 @@
       ]
     },
     "iqbal": {
-      "height": 1.0,
       "base": "bayu",
-      "name": "Iqbal"
+      "name": "Iqbal",
+      "skin": [
+        206,
+        152,
+        110
+      ],
+      "hair": [
+        16,
+        14,
+        20
+      ],
+      "hair2": null,
+      "face": "young",
+      "head_wear": "goku",
+      "glasses": true,
+      "glasses_style": "bold",
+      "glasses_c": [
+        22,
+        22,
+        26
+      ],
+      "top": "kaos",
+      "graphic": "text:GG",
+      "top_c": [
+        34,
+        38,
+        62
+      ],
+      "top_c2": [
+        96,
+        240,
+        170
+      ],
+      "sleeve": "short",
+      "lower": "pants",
+      "low_c": [
+        78,
+        82,
+        94
+      ],
+      "shoe": [
+        250,
+        250,
+        250
+      ],
+      "shoe2": [
+        236,
+        64,
+        56
+      ],
+      "blush": null,
+      "height": 0.99,
+      "width": 0.9,
+      "desc": "Iqbal, 18 th, gamer anak Komplek Diamond. Rambut hitam jabrik besar ala anime shonen (gaya Goku), kacamata frame tebal keren, kaos gamer GG, sneakers putih-merah. Penakut tapi ceria, pintar, ramah, gila hal baru."
     },
     "niko": {
       "hair": [

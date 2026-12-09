@@ -186,6 +186,16 @@
    "name": "Kardi",
    "voice": "Sadaltager",
    "voice_style": "Cowok umur empat puluhan, suara ramah dan heboh, cepat, logat Jawa-Jakarta, suka tertawa."
+  },
+  "suster_ngesot": {
+   "name": "Suster Ngesot",
+   "voice": "Gacrux",
+   "voice_style": "Kamu hantu suster perempuan yang menyeramkan; suara serak, dingin dan berbisik menyeret tiap kata dengan jeda panjang, kadang tiba-tiba membentak keras. Pelan, menggema, membuat merinding. Bukan lucu, bukan ramah."
+  },
+  "hantu_dokter": {
+   "name": "Hantu Dokter Jaga",
+   "voice": "Charon",
+   "voice_style": "Kamu hantu dokter laki-laki tua yang menyeramkan; suara berat, dalam, dingin dan datar seperti dokter yang lelah, bicara sangat pelan dengan jeda panjang, lalu membentak menggema di kata terakhir. Membuat merinding, tidak lucu."
   }
  },
  "tts_model": "gemini-2.5-flash-preview-tts",
