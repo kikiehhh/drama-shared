@@ -196,6 +196,11 @@
    "name": "Hantu Dokter Jaga",
    "voice": "Charon",
    "voice_style": "Kamu hantu dokter laki-laki tua yang menyeramkan; suara berat, dalam, dingin dan datar seperti dokter yang lelah, bicara sangat pelan dengan jeda panjang, lalu membentak menggema di kata terakhir. Membuat merinding, tidak lucu."
+  },
+  "allyss": {
+   "name": "Allyss",
+   "voice": "Vindemiatrix",
+   "voice_style": "Perempuan muda Indonesia. Suara lembut, halus, hangat dan jernih, volume pelan tapi artikulasi jelas, tanpa berbisik. Bahasa sehari-hari aku-kamu. Saat cuek, jawab pendek dengan jeda kecil, tetap lembut tanpa ketus. Saat penasaran tempo sedikit lebih cepat, intonasi naik tipis dan terdengar senyum kecil, tanpa meninggikan volume."
   }
  },
  "tts_model": "gemini-2.5-flash-preview-tts",
